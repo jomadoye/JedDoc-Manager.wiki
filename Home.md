@@ -1,0 +1,1 @@
+The documentation of this project has been moved to https://andela-jomadoye.github.io/slate/#introduction
